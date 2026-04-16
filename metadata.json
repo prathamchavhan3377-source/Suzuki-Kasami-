@@ -1,0 +1,5 @@
+{
+  "name": "Suzuki–Kasami Simulator",
+  "description": "An interactive visual simulation of the Suzuki–Kasami distributed mutual exclusion algorithm, featuring real-time animations of request broadcasting, token passing, and critical section management.",
+  "requestFramePermissions": []
+}
